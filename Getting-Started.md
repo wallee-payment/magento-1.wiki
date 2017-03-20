@@ -11,10 +11,19 @@
 
 ## Configuration
 
-1. Navigate to System > Configuration > Wallee Payment in your Magento store's backend and enter the Wallee application user's access information.
+1. Navigate to System > Configuration > Wallee Payment in your Magento store's backend and enter the Wallee 
+application user's access information.
+
+![Application user configuration](images/application-user-configuration.png)
+
 2. Switch to the Website scope to enter the space id.
+
+![Space configuration](images/space-id-configuration.png)
+
 3. On saving the configuration, the payment methods are created in the Magento store and the necessary webhooks are set up.
 
 ### Payment Method Configuration
 
 Most of the configuration of payment methods is done in Wallee. After following the steps of the basic configuration, the Wallee payment method configurations will be automatically synchronized into the Magento store. There are however a few payment method settings in the Magento store as well in System > Configuration > Payment Methods. To see the Wallee payment methods, you need to switch to the Website scope.
+
+![Payment method configuration](images/payment-method-configuration.png)
