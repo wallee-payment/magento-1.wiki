@@ -16,7 +16,7 @@ application user's access information.
 
 ![Application user configuration](images/application-user-configuration.png)
 
-2. Switch to the Website scope to enter the space id.
+2. Switch to the **Website scope ** to enter the space id. The website scope can be switched inside the backend on the top left corner.
 
 ![Space configuration](images/space-id-configuration.png)
 
