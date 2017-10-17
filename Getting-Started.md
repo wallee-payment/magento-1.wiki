@@ -28,3 +28,22 @@ application user's access information.
 Most of the configuration of payment methods is done in wallee. After following the steps of the basic configuration, the wallee payment method configurations will be synchronized automatically into the Magento store. There are just a few payment method settings in the Magento store as well in System > Configuration > Payment Methods. To see the wallee payment methods, you need to switch to the website scope.
 
 ![Payment method configuration](images/payment-method-configuration.png)
+
+
+## Further information
+
+Have a look at our documentation to get to know wallee in more details. There are a lot of interesting features that could be beneficial to you and save you a lot of money and time in your daily operations. Below there is just a list of the most important and most used features. 
+
+* [ESR Orange Einzahlungsscheine](https://wallee.com/features/esr.html)
+* [Document Templates](https://wallee.com/features/document-handling.html)
+* [Integrated Processors](https://app-wallee.com/en/processors)
+* [E-Mail Templates](https://wallee.com/features/document-handling.html)
+* [Cloud Printing](https://wallee.com/features/cloud-printing.html)
+* [Payment Routing](https://wallee.com/features/intelligent-payment-routing.html)
+
+
+## Support
+
+If you have questions use the support form in your space or use the [https://wallee.com/support.html](https://wallee.com/support.html)
+
+
