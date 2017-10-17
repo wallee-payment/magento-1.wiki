@@ -1,7 +1,7 @@
 ## Prerequisites
 
 1. If you don't already have one, create a [wallee](https://wallee.com/) account, set up a space and sign up for a Magento account.
-2. Create an application user that is allowed to access the space you want to link to the Magento store. Navigate to your account > application user and create your application user. The user ID and the authentication key will be shown to you.
+2. Create an application user that is allowed to access the space you want to link to the Magento store. Navigate to your wallee account > application user and create your application user. The user ID and the authentication key will be shown to you.
 3. Setup at least one processor, one payment method and a connector configuration. More Information about the processor concept can be found in the [documentation](https://app-wallee.com/doc/payment/processor-concept).
 
 ## Installation
