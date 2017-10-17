@@ -44,6 +44,6 @@ Have a look at our documentation to get to know wallee in more details. There ar
 
 ## Support
 
-If you have questions use the support form in your space or use the [https://wallee.com/support.html](https://wallee.com/support.html)
+If you have questions use the support form in your space or use the [online form](https://wallee.com/support.html)
 
 
