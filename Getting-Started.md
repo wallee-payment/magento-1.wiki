@@ -24,6 +24,6 @@ application user's access information.
 
 ### Payment Method Configuration
 
-Most of the configuration of payment methods is done in wallee. After following the steps of the basic configuration, the wallee payment method configurations will be synchronized automatically into the Magento store. There are however a few payment method settings in the Magento store as well in System > Configuration > Payment Methods. To see the wallee payment methods, you need to switch to the website scope.
+Most of the configuration of payment methods is done in wallee. After following the steps of the basic configuration, the wallee payment method configurations will be synchronized automatically into the Magento store. There are just a few payment method settings in the Magento store as well in System > Configuration > Payment Methods. To see the wallee payment methods, you need to switch to the website scope.
 
 ![Payment method configuration](images/payment-method-configuration.png)
