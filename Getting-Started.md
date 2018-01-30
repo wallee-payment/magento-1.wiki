@@ -2,7 +2,7 @@
 
 1. If you don't already have one, create a [wallee](https://wallee.com/) account, set up a space and sign up for a Magento account.
 2. Create an application user that is allowed to access the space you want to link to the Magento store. Navigate to your wallee account > application user and create your application user. The user ID and the authentication key will be shown to you. Make sure to write this information down.
-3. Make sure that you grant the application users the necessary rights (Account Admin) in order to configure the webhooks, payment methods etc. out of your WooCommerce store.
+3. Make sure that you grant the application users the necessary rights (Account Admin) in order to configure the webhooks, payment methods etc. out of your Magento store.
 4. Setup at least one processor, one payment method and a connector configuration. More Information about the processor concept can be found in the [documentation](https://app-wallee.com/doc/payment/processor-concept).
 5. If your are using Magento 1.6.x you need to install the [Magento compatibility module](https://github.com/wallee-payment/magento-fix-1.6).
 
